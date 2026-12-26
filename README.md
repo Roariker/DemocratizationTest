@@ -64,9 +64,9 @@ Not clearly. Across 33 countries in Eurostat's 2023 survey, places with more sat
 - **Noise:** alternate months rank countries almost identically (0.87 in 2024, 0.97 in 2026).
 - **Changing judge:** Anthropic classified every month with the same model, Claude Sonnet 4.6.
 
-## What this can't tell you
+## Alternative explanations
 
-- **A rival explanation remains open.** The index has no country data for Claude Code. If developers in richer countries moved their hardest work there, chat alone could show a flip like this. Between June–August 2025 and the same months of 2026, the app-building share fell in every income group: by 31% in higher-income countries and 25% in lower-income ones. So it wasn't only a rich-country shift, but the slightly larger drop there fits this explanation too.
+- **strongest rival explanation.** The index has no country data for Claude Code. If developers in richer countries moved their hardest work there, chat alone could show a flip like this. Between June–August 2025 and the same months of 2026, the app-building share fell in every income group: by 31% in higher-income countries and 25% in lower-income ones. So it wasn't only a rich-country shift, but the slightly larger drop there fits this explanation too.
 - **These are correlations between countries.** They don't show why any person uses Claude, and Claude users aren't typical of their country's population.
 - **The judge may not be neutral.** Claude could rate the same request differently by language or writing style, and that could vary by country.
 - **Sampling changed** in April and October 2026. The flip came earlier, but 2026 levels may be affected.
@@ -75,21 +75,11 @@ Not clearly. Across 33 countries in Eurostat's 2023 survey, places with more sat
 
 ## Run it
 
-Needs Python 3.11 or later. The processed data is included, so this takes about a minute:
-
-```
-pip install -e ".[dev]"
-beyondmap all
-pytest
-```
-
 To rebuild from the original sources (a 1.9 GB download, checked against Anthropic's published SHA-256):
 
 ```
 beyondmap fetch
 ```
-
-On Windows, use a short folder path if the mapping libraries fail to load.
 
 ## How it works
 
