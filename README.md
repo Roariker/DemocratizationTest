@@ -18,8 +18,11 @@ For each sampled chat, the [Anthropic Economic Index](https://huggingface.co/dat
 |---|---|---|
 | Beyond-human share, typical country | 1.8% | 13.7% |
 | Correlation with GDP per person | +0.41 | −0.67 |
+| Claude use per person: correlation with GDP per person | +0.66 | +0.91 |
 
 The share rose in every country with data for both periods, and it rose more in poorer ones. The correlation faded to about zero in September 2025 and was clearly negative by October, six months before Anthropic changed how it samples chats.
+
+Access did not flip. People in richer countries still use Claude far more, and that link has been strong since mid-2024. Its apparent rise should be read cautiously, because fewer chats could be located in April and May 2024.
 
 ![Two world maps, 2024 and 2026](figures/1_flip_maps.png)
 ![Monthly correlation with income](figures/2_flip_timeline.png)
@@ -66,7 +69,7 @@ Not clearly. Across 33 countries in Eurostat's 2023 survey, places with more sat
 
 ## Alternative explanations
 
-- **strongest rival explanation.** The index has no country data for Claude Code. If developers in richer countries moved their hardest work there, chat alone could show a flip like this. Between June–August 2025 and the same months of 2026, the app-building share fell in every income group: by 31% in higher-income countries and 25% in lower-income ones. So it wasn't only a rich-country shift, but the slightly larger drop there fits this explanation too.
+- **Claude Code migration is the strongest rival explanation.** The index has no country data for Claude Code. If developers in richer countries moved their hardest work there, chat alone could show a flip like this. Between June–August 2025 and the same months of 2026, the app-building share fell in every income group: by 31% in higher-income countries and 25% in lower-income ones. So it wasn't only a rich-country shift, but the slightly larger drop there fits this explanation too.
 - **These are correlations between countries.** They don't show why any person uses Claude, and Claude users aren't typical of their country's population.
 - **The judge may not be neutral.** Claude could rate the same request differently by language or writing style, and that could vary by country.
 - **Sampling changed** in April and October 2026. The flip came earlier, but 2026 levels may be affected.
