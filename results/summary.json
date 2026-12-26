@@ -47,6 +47,26 @@
       "n": 90
     }
   },
+  "access": {
+    "usage_vs_income_early": {
+      "rho": 0.6573,
+      "low": 0.5118,
+      "high": 0.7604,
+      "n": 90
+    },
+    "usage_vs_income_late": {
+      "rho": 0.9127,
+      "low": 0.8746,
+      "high": 0.9343,
+      "n": 116
+    },
+    "usage_vs_income_late_same_countries": {
+      "rho": 0.8871,
+      "low": 0.8282,
+      "high": 0.9214,
+      "n": 90
+    }
+  },
   "apps": {
     "apps_vs_income": {
       "rho": -0.7776,

@@ -1,63 +1,125 @@
-month,rho,low,high,n,sample
-2024-04,0.3510,0.1750,0.5057,85,balanced
-2024-05,0.3232,0.1383,0.4907,85,balanced
-2024-06,0.4449,0.2589,0.5994,85,balanced
-2024-07,0.3917,0.1822,0.5698,85,balanced
-2024-08,0.3073,0.0951,0.5014,85,balanced
-2024-09,0.3506,0.1447,0.5311,85,balanced
-2024-10,0.3356,0.1261,0.5115,85,balanced
-2024-11,0.5066,0.3253,0.6438,85,balanced
-2024-12,0.4984,0.3040,0.6546,85,balanced
-2025-01,0.3419,0.1313,0.5251,85,balanced
-2025-02,0.3328,0.1220,0.5065,85,balanced
-2025-03,0.3470,0.1227,0.5320,85,balanced
-2025-04,0.3198,0.1145,0.4913,85,balanced
-2025-05,0.4610,0.2815,0.6105,85,balanced
-2025-06,0.4672,0.2667,0.6277,85,balanced
-2025-07,0.3415,0.1123,0.5285,85,balanced
-2025-08,0.2249,0.0030,0.4288,85,balanced
-2025-09,0.0242,-0.1906,0.2334,85,balanced
-2025-10,-0.3736,-0.5553,-0.1792,85,balanced
-2025-11,-0.3570,-0.5369,-0.1486,85,balanced
-2025-12,-0.3373,-0.5180,-0.1267,85,balanced
-2026-01,-0.2889,-0.4856,-0.0690,85,balanced
-2026-02,-0.3425,-0.5333,-0.1280,85,balanced
-2026-03,-0.4937,-0.6626,-0.2903,85,balanced
-2026-04,-0.5974,-0.7342,-0.4274,85,balanced
-2026-05,-0.7256,-0.8293,-0.5885,85,balanced
-2026-06,-0.6927,-0.7934,-0.5488,85,balanced
-2026-07,-0.6274,-0.7518,-0.4735,85,balanced
-2026-08,-0.6119,-0.7538,-0.4391,85,balanced
-2026-09,-0.5958,-0.7438,-0.4171,85,balanced
-2026-10,-0.6130,-0.7655,-0.4365,85,balanced
-2024-04,0.3150,0.1226,0.4750,89,all published
-2024-05,0.3259,0.1491,0.4841,96,all published
-2024-06,0.3844,0.2160,0.5427,101,all published
-2024-07,0.2381,0.0573,0.4102,105,all published
-2024-08,0.3138,0.1263,0.4795,110,all published
-2024-09,0.2601,0.0671,0.4335,111,all published
-2024-10,0.2727,0.1029,0.4347,117,all published
-2024-11,0.3719,0.1998,0.5260,113,all published
-2024-12,0.3765,0.1980,0.5303,114,all published
-2025-01,0.2221,0.0322,0.3898,115,all published
-2025-02,0.1970,0.0104,0.3735,113,all published
-2025-03,0.2795,0.0945,0.4468,116,all published
-2025-04,0.2357,0.0624,0.3997,117,all published
-2025-05,0.3272,0.1640,0.4784,118,all published
-2025-06,0.3287,0.1519,0.4841,115,all published
-2025-07,0.2333,0.0433,0.4074,115,all published
-2025-08,0.1236,-0.0719,0.3054,115,all published
-2025-09,-0.0808,-0.2599,0.1100,116,all published
-2025-10,-0.4300,-0.5759,-0.2518,117,all published
-2025-11,-0.4415,-0.5931,-0.2563,112,all published
-2025-12,-0.4157,-0.5627,-0.2422,117,all published
-2026-01,-0.3621,-0.5183,-0.1722,116,all published
-2026-02,-0.3947,-0.5552,-0.2098,113,all published
-2026-03,-0.5563,-0.6863,-0.4029,116,all published
-2026-04,-0.6648,-0.7710,-0.5283,116,all published
-2026-05,-0.7358,-0.8171,-0.6224,118,all published
-2026-06,-0.7292,-0.8133,-0.6178,119,all published
-2026-07,-0.6681,-0.7639,-0.5465,120,all published
-2026-08,-0.6127,-0.7333,-0.4675,121,all published
-2026-09,-0.5887,-0.7143,-0.4373,124,all published
-2026-10,-0.5569,-0.6964,-0.3898,117,all published
+month,rho,low,high,n,measure,sample
+2024-04,0.3510,0.1750,0.5057,85,beyond_pct,balanced
+2024-05,0.3232,0.1383,0.4907,85,beyond_pct,balanced
+2024-06,0.4449,0.2589,0.5994,85,beyond_pct,balanced
+2024-07,0.3917,0.1822,0.5698,85,beyond_pct,balanced
+2024-08,0.3073,0.0951,0.5014,85,beyond_pct,balanced
+2024-09,0.3506,0.1447,0.5311,85,beyond_pct,balanced
+2024-10,0.3356,0.1261,0.5115,85,beyond_pct,balanced
+2024-11,0.5066,0.3253,0.6438,85,beyond_pct,balanced
+2024-12,0.4984,0.3040,0.6546,85,beyond_pct,balanced
+2025-01,0.3419,0.1313,0.5251,85,beyond_pct,balanced
+2025-02,0.3328,0.1220,0.5065,85,beyond_pct,balanced
+2025-03,0.3470,0.1227,0.5320,85,beyond_pct,balanced
+2025-04,0.3198,0.1145,0.4913,85,beyond_pct,balanced
+2025-05,0.4610,0.2815,0.6105,85,beyond_pct,balanced
+2025-06,0.4672,0.2667,0.6277,85,beyond_pct,balanced
+2025-07,0.3415,0.1123,0.5285,85,beyond_pct,balanced
+2025-08,0.2249,0.0030,0.4288,85,beyond_pct,balanced
+2025-09,0.0242,-0.1906,0.2334,85,beyond_pct,balanced
+2025-10,-0.3736,-0.5553,-0.1792,85,beyond_pct,balanced
+2025-11,-0.3570,-0.5369,-0.1486,85,beyond_pct,balanced
+2025-12,-0.3373,-0.5180,-0.1267,85,beyond_pct,balanced
+2026-01,-0.2889,-0.4856,-0.0690,85,beyond_pct,balanced
+2026-02,-0.3425,-0.5333,-0.1280,85,beyond_pct,balanced
+2026-03,-0.4937,-0.6626,-0.2903,85,beyond_pct,balanced
+2026-04,-0.5974,-0.7342,-0.4274,85,beyond_pct,balanced
+2026-05,-0.7256,-0.8293,-0.5885,85,beyond_pct,balanced
+2026-06,-0.6927,-0.7934,-0.5488,85,beyond_pct,balanced
+2026-07,-0.6274,-0.7518,-0.4735,85,beyond_pct,balanced
+2026-08,-0.6119,-0.7538,-0.4391,85,beyond_pct,balanced
+2026-09,-0.5958,-0.7438,-0.4171,85,beyond_pct,balanced
+2026-10,-0.6130,-0.7655,-0.4365,85,beyond_pct,balanced
+2024-04,0.3150,0.1226,0.4750,89,beyond_pct,all published
+2024-05,0.3259,0.1491,0.4841,96,beyond_pct,all published
+2024-06,0.3844,0.2160,0.5427,101,beyond_pct,all published
+2024-07,0.2381,0.0573,0.4102,105,beyond_pct,all published
+2024-08,0.3138,0.1263,0.4795,110,beyond_pct,all published
+2024-09,0.2601,0.0671,0.4335,111,beyond_pct,all published
+2024-10,0.2727,0.1029,0.4347,117,beyond_pct,all published
+2024-11,0.3719,0.1998,0.5260,113,beyond_pct,all published
+2024-12,0.3765,0.1980,0.5303,114,beyond_pct,all published
+2025-01,0.2221,0.0322,0.3898,115,beyond_pct,all published
+2025-02,0.1970,0.0104,0.3735,113,beyond_pct,all published
+2025-03,0.2795,0.0945,0.4468,116,beyond_pct,all published
+2025-04,0.2357,0.0624,0.3997,117,beyond_pct,all published
+2025-05,0.3272,0.1640,0.4784,118,beyond_pct,all published
+2025-06,0.3287,0.1519,0.4841,115,beyond_pct,all published
+2025-07,0.2333,0.0433,0.4074,115,beyond_pct,all published
+2025-08,0.1236,-0.0719,0.3054,115,beyond_pct,all published
+2025-09,-0.0808,-0.2599,0.1100,116,beyond_pct,all published
+2025-10,-0.4300,-0.5759,-0.2518,117,beyond_pct,all published
+2025-11,-0.4415,-0.5931,-0.2563,112,beyond_pct,all published
+2025-12,-0.4157,-0.5627,-0.2422,117,beyond_pct,all published
+2026-01,-0.3621,-0.5183,-0.1722,116,beyond_pct,all published
+2026-02,-0.3947,-0.5552,-0.2098,113,beyond_pct,all published
+2026-03,-0.5563,-0.6863,-0.4029,116,beyond_pct,all published
+2026-04,-0.6648,-0.7710,-0.5283,116,beyond_pct,all published
+2026-05,-0.7358,-0.8171,-0.6224,118,beyond_pct,all published
+2026-06,-0.7292,-0.8133,-0.6178,119,beyond_pct,all published
+2026-07,-0.6681,-0.7639,-0.5465,120,beyond_pct,all published
+2026-08,-0.6127,-0.7333,-0.4675,121,beyond_pct,all published
+2026-09,-0.5887,-0.7143,-0.4373,124,beyond_pct,all published
+2026-10,-0.5569,-0.6964,-0.3898,117,beyond_pct,all published
+2024-04,0.2947,0.0784,0.4740,85,usage_index,balanced
+2024-05,0.2759,0.0609,0.4576,85,usage_index,balanced
+2024-06,0.5055,0.3288,0.6490,85,usage_index,balanced
+2024-07,0.7126,0.5799,0.8117,85,usage_index,balanced
+2024-08,0.7465,0.6278,0.8330,85,usage_index,balanced
+2024-09,0.7577,0.6362,0.8448,85,usage_index,balanced
+2024-10,0.7565,0.6336,0.8449,85,usage_index,balanced
+2024-11,0.7937,0.6829,0.8693,85,usage_index,balanced
+2024-12,0.8186,0.7175,0.8844,85,usage_index,balanced
+2025-01,0.8182,0.7200,0.8829,85,usage_index,balanced
+2025-02,0.8174,0.7188,0.8845,85,usage_index,balanced
+2025-03,0.8214,0.7211,0.8900,85,usage_index,balanced
+2025-04,0.7997,0.6920,0.8748,85,usage_index,balanced
+2025-05,0.7930,0.6750,0.8729,85,usage_index,balanced
+2025-06,0.7987,0.6873,0.8779,85,usage_index,balanced
+2025-07,0.8098,0.7053,0.8832,85,usage_index,balanced
+2025-08,0.8188,0.7163,0.8874,85,usage_index,balanced
+2025-09,0.8267,0.7294,0.8940,85,usage_index,balanced
+2025-10,0.8430,0.7511,0.9043,85,usage_index,balanced
+2025-11,0.8558,0.7678,0.9105,85,usage_index,balanced
+2025-12,0.8533,0.7706,0.9070,85,usage_index,balanced
+2026-01,0.8645,0.7884,0.9120,85,usage_index,balanced
+2026-02,0.8674,0.7958,0.9142,85,usage_index,balanced
+2026-03,0.8822,0.8127,0.9259,85,usage_index,balanced
+2026-04,0.8947,0.8367,0.9300,85,usage_index,balanced
+2026-05,0.8965,0.8396,0.9317,85,usage_index,balanced
+2026-06,0.8909,0.8368,0.9240,85,usage_index,balanced
+2026-07,0.8781,0.8173,0.9143,85,usage_index,balanced
+2026-08,0.8911,0.8339,0.9251,85,usage_index,balanced
+2026-09,0.8884,0.8298,0.9212,85,usage_index,balanced
+2026-10,0.8963,0.8393,0.9272,85,usage_index,balanced
+2024-04,0.3300,0.1188,0.5132,89,usage_index,all published
+2024-05,0.3253,0.1350,0.5000,96,usage_index,all published
+2024-06,0.5883,0.4446,0.7105,101,usage_index,all published
+2024-07,0.7416,0.6276,0.8242,105,usage_index,all published
+2024-08,0.7876,0.6849,0.8538,110,usage_index,all published
+2024-09,0.7964,0.6994,0.8642,111,usage_index,all published
+2024-10,0.7924,0.6973,0.8588,117,usage_index,all published
+2024-11,0.8083,0.7178,0.8705,113,usage_index,all published
+2024-12,0.8296,0.7529,0.8830,114,usage_index,all published
+2025-01,0.8340,0.7522,0.8871,115,usage_index,all published
+2025-02,0.8390,0.7571,0.8922,113,usage_index,all published
+2025-03,0.8452,0.7700,0.8939,116,usage_index,all published
+2025-04,0.8254,0.7366,0.8806,117,usage_index,all published
+2025-05,0.8271,0.7463,0.8841,118,usage_index,all published
+2025-06,0.8324,0.7451,0.8881,115,usage_index,all published
+2025-07,0.8402,0.7592,0.8920,115,usage_index,all published
+2025-08,0.8470,0.7664,0.8958,115,usage_index,all published
+2025-09,0.8521,0.7798,0.8993,116,usage_index,all published
+2025-10,0.8677,0.8008,0.9105,117,usage_index,all published
+2025-11,0.8673,0.7961,0.9113,112,usage_index,all published
+2025-12,0.8768,0.8149,0.9134,117,usage_index,all published
+2026-01,0.8793,0.8246,0.9156,116,usage_index,all published
+2026-02,0.8798,0.8253,0.9153,113,usage_index,all published
+2026-03,0.8980,0.8469,0.9302,116,usage_index,all published
+2026-04,0.9104,0.8665,0.9368,116,usage_index,all published
+2026-05,0.9140,0.8731,0.9388,118,usage_index,all published
+2026-06,0.9117,0.8717,0.9351,119,usage_index,all published
+2026-07,0.9017,0.8591,0.9261,120,usage_index,all published
+2026-08,0.9133,0.8769,0.9348,121,usage_index,all published
+2026-09,0.9107,0.8740,0.9335,124,usage_index,all published
+2026-10,0.9169,0.8791,0.9387,117,usage_index,all published

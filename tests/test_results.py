@@ -35,6 +35,7 @@ def test_readme_quotes_the_computed_numbers(summary):
         summary["robustness"]["without_software_topic"],
         summary["robustness"]["high_income_only"], summary["robustness"]["not_high_income"],
         jobs["beyond"], jobs["beyond_given_income"],
+        summary["access"]["usage_vs_income_early"], summary["access"]["usage_vs_income_late"],
     ]  # fmt: skip
     expected = [f"{c['rho']:+.2f}".replace("-", "−") for c in correlations]
     expected += [f"{moran[k]['I']:.2f}" for k in moran]

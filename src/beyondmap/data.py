@@ -158,11 +158,11 @@ def fetch(index_csv: Path | None = None) -> None:
     elif sha256(index_csv) != cfg.AEI_SHA256:
         raise ValueError(f"{index_csv} is not the pinned Economic Index file")
     country_month, country_topic = reduce_index(index_csv)
-    country_month.to_csv(cfg.PROCESSED / "country_month.csv", index=False)
+    country_month.to_csv(cfg.PROCESSED / "country_month.csv", index=False, lineterminator="\n")
     late = country_topic[country_topic["month"].isin(cfg.LATE)]
-    late.to_csv(cfg.PROCESSED / "country_topic_late.csv", index=False)
+    late.to_csv(cfg.PROCESSED / "country_topic_late.csv", index=False, lineterminator="\n")
 
-    build_covariates().to_csv(cfg.PROCESSED / "covariates.csv", index=False)
+    build_covariates().to_csv(cfg.PROCESSED / "covariates.csv", index=False, lineterminator="\n")
 
     borders = build_borders(download(cfg.BORDERS_URL, cfg.RAW / "borders_50m.geojson"))
     target = cfg.PROCESSED / "borders.geojson"

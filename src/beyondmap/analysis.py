@@ -62,6 +62,8 @@ def run() -> Analysis:
     early = stats.window_mean(panel, "beyond_pct", cfg.EARLY)
     late = stats.window_mean(panel, "beyond_pct", cfg.LATE)
     apps = stats.window_mean(panel, "app_pct", cfg.LATE)
+    usage_early = stats.window_mean(panel, "usage_index", cfg.EARLY)
+    usage_late = stats.window_mean(panel, "usage_index", cfg.LATE)
     apps_before = stats.window_mean(panel, "app_pct", BEFORE_FLIP)
     rise = late - stats.window_mean(panel, "beyond_pct", BEFORE_FLIP)
     points = spatial.country_points(borders)
@@ -81,12 +83,17 @@ def run() -> Analysis:
     both = early.index.intersection(late.index)
 
     monthly = pd.concat(
-        [stats.monthly_income_link(panel, gdp, balanced) for balanced in (True, False)]
+        [
+            stats.monthly_income_link(panel, gdp, balanced, column)
+            for column in ("beyond_pct", "usage_index")
+            for balanced in (True, False)
+        ]
     )
     countries = pd.concat(
         [
             covariates[["country", "region", "income_group", "gdp_pc_ppp", "job_satisfaction"]],
             early.rename("beyond_2024"), late.rename("beyond_2026"), apps.rename("app_2026"),
+            usage_early.rename("usage_index_2024"), usage_late.rename("usage_index_2026"),
             gap[["gap", "mix", "within"]].add_prefix("vs_usa_"),
             raw_clusters["cluster"], income_clusters["cluster"].rename("cluster_given_income"),
         ],
@@ -102,6 +109,13 @@ def run() -> Analysis:
             "late": stats.spearman(late, gdp),
             "early_same_countries": stats.spearman(early[both], gdp),
             "late_same_countries": stats.spearman(late[both], gdp),
+        },
+        "access": {
+            "usage_vs_income_early": stats.spearman(usage_early, gdp),
+            "usage_vs_income_late": stats.spearman(usage_late, gdp),
+            "usage_vs_income_late_same_countries": stats.spearman(
+                usage_late[usage_late.index.intersection(usage_early.index)], gdp
+            ),
         },
         "apps": {
             "apps_vs_income": stats.spearman(apps, gdp),

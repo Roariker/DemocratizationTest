@@ -35,6 +35,7 @@ EUROSTAT_SERIES = "A,TOTAL,AVG,Y_GE16,T,RTG"
 OVERALL_METRICS = {
     "human_only_ability_pct": "human_only_pct",
     "artifact_app_or_website_pct": "app_pct",
+    "usage_per_capita_index": "usage_index",
 }
 TOPIC_METRICS = {"pct": "topic_pct", "human_only_ability_pct": "human_only_pct"}
 

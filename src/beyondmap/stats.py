@@ -44,13 +44,17 @@ def window_mean(panel: pd.DataFrame, column: str, months: list[str]) -> pd.Serie
     return wide.reindex(columns=months).dropna().mean(axis=1).rename(column)
 
 
-def monthly_income_link(panel: pd.DataFrame, gdp: pd.Series, balanced: bool) -> pd.DataFrame:
-    """Correlation between beyond-human share and income, separately for each month."""
-    wide = panel.pivot(index="iso3", columns="month", values="beyond_pct")
+def monthly_income_link(
+    panel: pd.DataFrame, gdp: pd.Series, balanced: bool, column: str = "beyond_pct"
+) -> pd.DataFrame:
+    """Correlation between ``column`` and income, separately for each month."""
+    wide = panel.pivot(index="iso3", columns="month", values=column)
     if balanced:
         wide = wide.dropna()
     rows = [{"month": month, **spearman(wide[month], gdp)} for month in wide.columns]
-    return pd.DataFrame(rows).assign(sample="balanced" if balanced else "all published")
+    return pd.DataFrame(rows).assign(
+        measure=column, sample="balanced" if balanced else "all published"
+    )
 
 
 def fit(y: pd.Series, predictors: pd.DataFrame):

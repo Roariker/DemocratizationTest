@@ -110,34 +110,40 @@ def flip_maps(result: Analysis, world: gpd.GeoDataFrame) -> None:
     save(fig, "1_flip_maps.png")
 
 
+def balanced_link(result: Analysis, measure: str) -> pd.DataFrame:
+    rows = result.monthly
+    return rows[(rows["sample"] == "balanced") & (rows["measure"] == measure)]
+
+
 def flip_timeline(result: Analysis) -> None:
-    data = result.monthly[result.monthly["sample"] == "balanced"]
-    x = pd.to_datetime(data["month"])
-    fig = plt.figure(figsize=(10, 5.4))
+    beyond = balanced_link(result, "beyond_pct")
+    usage = balanced_link(result, "usage_index")
+    fig = plt.figure(figsize=(10, 5.8))
     heading(
         fig,
-        "The link with income reversed in autumn 2025",
-        "Monthly correlation between a country's income and its beyond-human share "
-        f"(same {data['n'].iloc[0]} countries throughout, 95% interval shaded)",
+        "What people do with Claude flipped. Who uses it most did not.",
+        "Monthly correlation with a country's income "
+        f"(same {beyond['n'].iloc[0]} countries throughout, 95% intervals shaded)",
     )
-    ax = fig.add_axes((0.08, 0.14, 0.88, 0.67))
+    ax = fig.add_axes((0.08, 0.13, 0.88, 0.7))
     ax.axhline(0, color=INK, linewidth=1)
-    ax.fill_between(x, data["low"], data["high"], color=BLUE, alpha=0.15, linewidth=0)
-    ax.plot(x, data["rho"], color=BLUE, linewidth=2)
-    ax.text(x.iloc[0], 0.72, "Higher in richer countries", color=MUTED)
-    ax.text(x.iloc[0], -0.83, "Higher in poorer countries", color=MUTED)
+    for data, color in ((usage, ORANGE), (beyond, BLUE)):
+        x = pd.to_datetime(data["month"])
+        ax.fill_between(x, data["low"], data["high"], color=color, alpha=0.15, linewidth=0)
+        ax.plot(x, data["rho"], color=color, linewidth=2)
+        ax.annotate(
+            signed(data["rho"].iloc[-1]), (x.iloc[-1], data["rho"].iloc[-1]),
+            xytext=(6, 0), textcoords="offset points", va="center", weight="bold",
+        )  # fmt: skip
+    start = pd.Timestamp("2024-08-01")
+    ax.text(start, 0.92, "Claude use per person", weight="bold", va="center")
+    ax.text(start, 0.05, "Beyond-human share of chats", weight="bold", va="center")
     change = pd.Timestamp("2026-04-01")
     ax.axvline(change, color=AXIS, linewidth=1)
-    ax.text(
-        change, 0.72, " Anthropic changes\n chat sampling", color=MUTED, fontsize=9, va="center"
-    )
-    for i in (0, -1):
-        ax.annotate(
-            signed(data["rho"].iloc[i]), (x.iloc[i], data["rho"].iloc[i]),
-            xytext=(0, 9), textcoords="offset points", ha="center", weight="bold",
-        )  # fmt: skip
-    ax.set_ylim(-0.92, 0.85)
-    ax.set_ylabel("Spearman correlation")
+    ax.text(change, 0.27, " Anthropic changes\n chat sampling", color=MUTED, fontsize=9)
+    ax.set_xlim(pd.Timestamp("2024-03-10"), pd.Timestamp("2026-12-15"))
+    ax.set_ylim(-1, 1)
+    ax.set_ylabel("\u2190 Higher in poorer countries      Higher in richer countries \u2192")
     ax.grid(axis="x", visible=False)
     save(fig, "2_flip_timeline.png")
 
@@ -254,7 +260,7 @@ def animation(result: Analysis, world: gpd.GeoDataFrame) -> None:
     """Three-month rolling ranks, so single noisy months do not flicker."""
     wide = result.panel.pivot(index="iso3", columns="month", values="beyond_pct")
     smooth = wide.T.rolling(3).mean().T.dropna(axis=1, how="all")
-    rho = result.monthly[result.monthly["sample"] == "balanced"].set_index("month")["rho"]
+    rho = balanced_link(result, "beyond_pct").set_index("month")["rho"]
     fig = plt.figure(figsize=(8, 5))
     ax = fig.add_axes((0.02, 0.05, 0.96, 0.78))
     fig.text(0.03, 0.965, "Who brings Claude work they couldn't do alone?", fontsize=14,
