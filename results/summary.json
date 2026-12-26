@@ -1,0 +1,311 @@
+{
+  "windows": {
+    "early": [
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10"
+    ],
+    "late": [
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10"
+    ]
+  },
+  "median_beyond_pct": {
+    "early": 1.7633,
+    "late": 13.6933
+  },
+  "income_link": {
+    "early": {
+      "rho": 0.4059,
+      "low": 0.2135,
+      "high": 0.5593,
+      "n": 90
+    },
+    "late": {
+      "rho": -0.6746,
+      "low": -0.7767,
+      "high": -0.5358,
+      "n": 116
+    },
+    "early_same_countries": {
+      "rho": 0.4059,
+      "low": 0.2135,
+      "high": 0.5593,
+      "n": 90
+    },
+    "late_same_countries": {
+      "rho": -0.6511,
+      "low": -0.7797,
+      "high": -0.4859,
+      "n": 90
+    }
+  },
+  "apps": {
+    "apps_vs_income": {
+      "rho": -0.7776,
+      "low": -0.8432,
+      "high": -0.686,
+      "n": 116
+    },
+    "beyond_vs_income_given_apps": {
+      "rho": -0.1335,
+      "low": -0.3291,
+      "high": 0.0555,
+      "n": 116
+    },
+    "beyond_vs_apps_given_income": {
+      "rho": 0.6005,
+      "low": 0.4128,
+      "high": 0.7323,
+      "n": 116
+    },
+    "apps_vs_income_before_flip": {
+      "rho": -0.6721,
+      "low": -0.7704,
+      "high": -0.5395,
+      "n": 115
+    },
+    "earlier_apps_vs_later_rise": {
+      "rho": 0.6839,
+      "low": 0.5516,
+      "high": 0.7953,
+      "n": 114
+    },
+    "earlier_apps_vs_later_rise_given_income": {
+      "rho": 0.3715,
+      "low": 0.1285,
+      "high": 0.5844,
+      "n": 113
+    }
+  },
+  "regression": {
+    "r2_income": 0.4206,
+    "r2_income_apps": 0.655,
+    "coefficients": {
+      "const": 13.4218,
+      "log_gdp": -0.2696,
+      "log_app_share": 2.3409
+    },
+    "p_values": {
+      "const": 0.0,
+      "log_gdp": 0.3731,
+      "log_app_share": 0.0
+    }
+  },
+  "decomposition_vs_usa": {
+    "countries": 95,
+    "gap": 5.8147,
+    "mix": 2.0194,
+    "within": 3.7953,
+    "within_share": 0.6527
+  },
+  "moran": {
+    "early": {
+      "I": 0.3401,
+      "expected": -0.0111,
+      "p": 0.0001,
+      "n": 91,
+      "k": 5
+    },
+    "late": {
+      "I": 0.5988,
+      "expected": -0.0086,
+      "p": 0.0001,
+      "n": 117,
+      "k": 5
+    },
+    "late_given_income": {
+      "I": 0.4995,
+      "expected": -0.0087,
+      "p": 0.0001,
+      "n": 116,
+      "k": 5
+    },
+    "late_given_income_apps": {
+      "I": 0.3189,
+      "expected": -0.0087,
+      "p": 0.0001,
+      "n": 116,
+      "k": 5
+    }
+  },
+  "clusters": {
+    "raw": {
+      "High, neighbours high": [
+        "ARE",
+        "BEN",
+        "BFA",
+        "CIV",
+        "CMR",
+        "GHA",
+        "IRQ",
+        "KWT",
+        "NGA",
+        "QAT",
+        "SEN",
+        "TGO"
+      ],
+      "Low, neighbours high": [
+        "CYP"
+      ],
+      "Low, neighbours low": [
+        "BEL",
+        "CHE",
+        "DEU",
+        "DNK",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "IRL",
+        "ISL",
+        "LTU",
+        "LUX",
+        "LVA",
+        "NLD",
+        "NOR",
+        "POL",
+        "SWE"
+      ]
+    },
+    "given_income": {
+      "High, neighbours high": [
+        "ARE",
+        "BHR",
+        "KWT",
+        "OMN",
+        "QAT",
+        "SAU"
+      ],
+      "Low, neighbours low": [
+        "EST",
+        "FIN",
+        "ISL",
+        "LVA",
+        "NOR",
+        "SWE"
+      ]
+    }
+  },
+  "robustness": {
+    "odd_even_reliability_early": {
+      "rho": 0.8687,
+      "low": 0.7815,
+      "high": 0.9253,
+      "n": 91
+    },
+    "odd_even_reliability_late": {
+      "rho": 0.9746,
+      "low": 0.9545,
+      "high": 0.9841,
+      "n": 117
+    },
+    "without_software_topic": {
+      "rho": -0.6271,
+      "low": -0.7507,
+      "high": -0.4664,
+      "n": 95
+    },
+    "high_income_only": {
+      "rho": -0.4645,
+      "low": -0.6819,
+      "high": -0.2155,
+      "n": 50
+    },
+    "not_high_income": {
+      "rho": -0.3697,
+      "low": -0.5688,
+      "high": -0.1283,
+      "n": 66
+    },
+    "drop_one_region": {
+      "East Asia & Pacific": {
+        "rho": -0.6793,
+        "low": -0.7944,
+        "high": -0.5349,
+        "n": 104
+      },
+      "Europe & Central Asia": {
+        "rho": -0.4199,
+        "low": -0.5987,
+        "high": -0.1943,
+        "n": 73
+      },
+      "Latin America & Caribbean": {
+        "rho": -0.6937,
+        "low": -0.8013,
+        "high": -0.5463,
+        "n": 97
+      },
+      "Middle East, North Africa, Afghanistan & Pakistan": {
+        "rho": -0.8044,
+        "low": -0.87,
+        "high": -0.7013,
+        "n": 99
+      },
+      "North America": {
+        "rho": -0.6624,
+        "low": -0.7672,
+        "high": -0.524,
+        "n": 114
+      },
+      "South Asia": {
+        "rho": -0.6852,
+        "low": -0.791,
+        "high": -0.5503,
+        "n": 112
+      },
+      "Sub-Saharan Africa": {
+        "rho": -0.6402,
+        "low": -0.7582,
+        "high": -0.4922,
+        "n": 97
+      }
+    },
+    "moran_late_by_neighbours": {
+      "4": {
+        "I": 0.5956,
+        "expected": -0.0086,
+        "p": 0.0001,
+        "n": 117,
+        "k": 4
+      },
+      "8": {
+        "I": 0.6066,
+        "expected": -0.0086,
+        "p": 0.0001,
+        "n": 117,
+        "k": 8
+      }
+    },
+    "topics_negative": 15,
+    "topics_tested": 18
+  },
+  "job_satisfaction": {
+    "beyond": {
+      "rho": -0.4581,
+      "low": -0.7643,
+      "high": -0.0661,
+      "n": 33
+    },
+    "beyond_given_income": {
+      "rho": -0.2085,
+      "low": -0.6126,
+      "high": 0.1981,
+      "n": 33
+    },
+    "income": {
+      "rho": 0.4554,
+      "low": 0.063,
+      "high": 0.7294,
+      "n": 33
+    }
+  }
+}

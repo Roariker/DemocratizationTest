@@ -1,0 +1,118 @@
+iso3,country,region,income_group,gdp_pc_ppp,job_satisfaction,beyond_2024,beyond_2026,app_2026,vs_usa_gap,vs_usa_mix,vs_usa_within,cluster,cluster_given_income
+AGO,Angola,Sub-Saharan Africa,Lower middle income,10251.3457,,,18.6950,6.9250,,,,Not significant,Not significant
+ALB,Albania,Europe & Central Asia,Upper middle income,28193.8389,5.9000,1.8150,14.0817,4.8233,,,,Not significant,Not significant
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,84729.8922,,2.8233,13.6933,4.1750,6.3229,1.6362,4.6866,"High, neighbours high","High, neighbours high"
+ARG,Argentina,Latin America & Caribbean,Upper middle income,32616.2596,,1.6550,14.2500,4.8950,6.8698,2.2743,4.5956,Not significant,Not significant
+ARM,Armenia,Europe & Central Asia,Upper middle income,24731.9215,,,11.3533,3.9600,,,,Not significant,Not significant
+AUS,Australia,East Asia & Pacific,High income,72198.4114,,2.4950,8.2833,2.7800,0.8850,0.3573,0.5277,Not significant,Not significant
+AUT,Austria,Europe & Central Asia,High income,77596.7898,7.7000,1.9283,9.4517,3.1483,1.9962,0.7051,1.2910,Not significant,Not significant
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,26121.1366,,,16.8950,6.0617,9.3564,3.8319,5.5246,Not significant,Not significant
+BEL,Belgium,Europe & Central Asia,High income,74815.8131,7.7000,2.1517,9.8000,3.0783,2.3550,0.3798,1.9752,"Low, neighbours low",Not significant
+BEN,Benin,Sub-Saharan Africa,Lower middle income,5685.9749,,1.9617,18.4800,6.5883,10.8465,3.6318,7.2147,"High, neighbours high",Not significant
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,3071.6255,,,17.7950,4.7917,,,,"High, neighbours high",Not significant
+BGD,Bangladesh,South Asia,Lower middle income,10153.7084,,1.0917,15.2617,6.8850,7.8570,3.5779,4.2792,Not significant,Not significant
+BGR,Bulgaria,Europe & Central Asia,High income,44675.2134,6.2000,1.6283,12.0167,3.9483,4.5633,2.0491,2.5141,Not significant,Not significant
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,70868.6278,,,16.3750,5.6533,,,,Not significant,"High, neighbours high"
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,26553.8522,,,12.7983,4.5667,,,,Not significant,Not significant
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,12873.0395,,1.2783,17.6217,4.9000,10.4419,3.0773,7.3646,Not significant,Not significant
+BRA,Brazil,Latin America & Caribbean,Upper middle income,23433.2898,,2.4167,16.7933,5.5100,9.4426,3.2158,6.2268,Not significant,Not significant
+CAN,Canada,North America,High income,66782.7016,,1.6850,8.1200,2.8483,0.7378,0.3181,0.4197,Not significant,Not significant
+CHE,Switzerland,Europe & Central Asia,High income,102567.2342,7.8000,1.7667,9.1633,2.9117,1.7238,0.3120,1.4117,"Low, neighbours low",Not significant
+CHL,Chile,Latin America & Caribbean,High income,37774.0879,,1.4783,14.4833,4.0900,7.1231,1.9876,5.1355,Not significant,Not significant
+CIV,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,8208.9090,,2.0167,18.7850,5.7883,11.3991,3.1778,8.2213,"High, neighbours high",Not significant
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,5802.7074,,,18.5983,5.7833,11.0203,2.9349,8.0854,"High, neighbours high",Not significant
+COL,Colombia,Latin America & Caribbean,Upper middle income,22624.8521,,1.1283,15.6750,4.2183,8.3456,2.4484,5.8972,Not significant,Not significant
+CRI,Costa Rica,Latin America & Caribbean,High income,33814.7696,,1.2367,12.9883,4.0100,5.5163,1.8546,3.6618,Not significant,Not significant
+CYP,Cyprus,Europe & Central Asia,High income,67814.5781,7.9000,,11.7850,3.7567,4.2834,1.5753,2.7080,"Low, neighbours high",Not significant
+CZE,Czechia,Europe & Central Asia,High income,60344.3266,7.7000,1.9050,9.6383,3.7700,2.0773,1.3811,0.6962,Not significant,Not significant
+DEU,Germany,Europe & Central Asia,High income,76387.2530,7.2000,1.7633,9.7933,3.2267,2.3781,0.7135,1.6646,"Low, neighbours low",Not significant
+DNK,Denmark,Europe & Central Asia,High income,84733.3086,7.7000,1.7850,8.7700,3.0183,1.4232,0.6429,0.7803,"Low, neighbours low",Not significant
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,28721.0965,,1.3400,16.3750,5.4433,8.9863,3.0128,5.9734,Not significant,Not significant
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,18586.2607,,1.8133,16.2817,5.8517,8.7452,2.5602,6.1850,Not significant,Not significant
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,16756.6540,,0.8667,15.6650,4.0167,8.3053,2.1721,6.1332,Not significant,Not significant
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,20204.0131,,1.9950,18.3500,6.2767,11.0007,4.0577,6.9431,Not significant,Not significant
+ESP,Spain,Europe & Central Asia,High income,59964.2534,7.3000,2.0900,12.5283,3.8850,5.1530,1.3838,3.7693,Not significant,Not significant
+EST,Estonia,Europe & Central Asia,High income,52465.8658,7.7000,1.7750,9.0167,3.2017,1.7897,1.5960,0.1937,"Low, neighbours low","Low, neighbours low"
+FIN,Finland,Europe & Central Asia,High income,66192.8920,7.9000,1.7267,8.1317,2.8567,0.7438,0.8292,-0.0854,"Low, neighbours low","Low, neighbours low"
+FRA,France,Europe & Central Asia,High income,63974.4445,7.1000,2.2267,10.4150,3.1983,3.0141,0.4358,2.5783,"Low, neighbours low",Not significant
+GBR,United Kingdom,Europe & Central Asia,High income,64693.1213,,1.6050,8.4800,3.0100,1.0688,0.3681,0.7007,"Low, neighbours low",Not significant
+GEO,Georgia,Europe & Central Asia,Upper middle income,29682.0108,,1.9533,10.7283,3.4650,3.3789,1.8450,1.5339,Not significant,Not significant
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,8610.2797,,1.3133,14.1367,6.1500,6.7959,2.3298,4.4661,"High, neighbours high",Not significant
+GRC,Greece,Europe & Central Asia,High income,45457.9008,6.8000,2.0533,11.7017,3.7167,4.4291,1.5315,2.8975,Not significant,Not significant
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,15197.0831,,0.9217,13.9267,4.2833,6.7768,2.1672,4.6096,Not significant,Not significant
+HND,Honduras,Latin America & Caribbean,Lower middle income,7871.0913,,,14.1017,4.9317,,,,Not significant,Not significant
+HRV,Croatia,Europe & Central Asia,High income,51538.1734,7.4000,1.9433,10.5167,3.4467,2.8823,1.1946,1.6876,Not significant,Not significant
+HTI,Haiti,Latin America & Caribbean,Lower middle income,3133.7235,,,14.5200,6.7883,,,,Not significant,Not significant
+HUN,Hungary,Europe & Central Asia,High income,49839.0990,7.8000,2.6300,12.1683,4.2483,4.6182,1.9393,2.6789,Not significant,Not significant
+IDN,Indonesia,East Asia & Pacific,Upper middle income,17659.7921,,0.9017,14.2617,4.0550,6.8798,2.4800,4.3998,Not significant,Not significant
+IND,India,South Asia,Lower middle income,11825.2493,,1.1033,14.4950,5.9833,7.1235,3.2764,3.8471,Not significant,Not significant
+IRL,Ireland,Europe & Central Asia,High income,146527.7792,7.6000,1.4100,7.8800,2.6550,0.4625,-0.0536,0.5161,"Low, neighbours low",Not significant
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,12856.6428,,4.1717,20.2633,6.7133,12.8647,3.1944,9.6704,"High, neighbours high",Not significant
+ISL,Iceland,Europe & Central Asia,High income,83299.3918,,,8.4167,3.5833,,,,"Low, neighbours low","Low, neighbours low"
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,60285.7161,,2.0667,15.1567,4.8950,7.7093,2.7099,4.9994,Not significant,Not significant
+ITA,Italy,Europe & Central Asia,High income,62966.5349,7.2000,2.4000,11.5433,3.3967,4.1346,1.2437,2.8909,Not significant,Not significant
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,13306.9788,,1.5117,12.6833,5.2017,,,,Not significant,Not significant
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,12631.6299,,1.7717,16.7617,4.7333,9.0336,2.9444,6.0892,Not significant,Not significant
+JPN,Japan,East Asia & Pacific,High income,55421.8798,,4.0900,12.5600,3.0483,5.1779,0.8156,4.3623,Not significant,Not significant
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,44293.4840,,1.8867,13.3550,3.4400,5.9887,1.6335,4.3552,Not significant,Not significant
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,7015.9358,,0.9450,13.9667,6.7267,6.5800,3.4794,3.1006,Not significant,Not significant
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,9219.5144,,,13.3533,4.1367,,,,Not significant,Not significant
+KHM,Cambodia,East Asia & Pacific,Lower middle income,8542.6965,,,14.8350,7.4983,,,,Not significant,Not significant
+KOR,"Korea, Rep.",East Asia & Pacific,High income,63440.9069,,5.8133,14.8283,2.7317,7.4407,1.2915,6.1491,Not significant,Not significant
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,56467.7272,,2.8450,16.8167,5.3217,9.6844,2.2065,7.4779,"High, neighbours high","High, neighbours high"
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,11984.7063,,1.6300,14.7433,4.9150,7.5109,2.5000,5.0109,Not significant,Not significant
+LKA,Sri Lanka,South Asia,Upper middle income,17065.0299,,1.9100,13.8833,6.0133,6.3845,3.6626,2.7219,Not significant,Not significant
+LTU,Lithuania,Europe & Central Asia,High income,57406.9579,7.8000,1.5733,9.0117,2.9567,1.7959,1.1572,0.6387,"Low, neighbours low",Not significant
+LUX,Luxembourg,Europe & Central Asia,High income,156657.0083,7.2000,,9.2483,2.4633,1.5246,0.7251,0.7996,"Low, neighbours low",Not significant
+LVA,Latvia,Europe & Central Asia,High income,46682.3021,7.6000,,10.0117,3.3550,3.6909,1.4243,2.2666,"Low, neighbours low","Low, neighbours low"
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,11215.3252,,1.8900,16.6283,4.7900,9.2166,2.6386,6.5780,Not significant,Not significant
+MDA,Moldova,Europe & Central Asia,Upper middle income,19856.2830,,,12.5833,3.6133,,,,Not significant,Not significant
+MDG,Madagascar,Sub-Saharan Africa,Low income,1952.4843,,0.9550,15.9883,6.1117,6.4859,3.0507,3.4352,Not significant,Not significant
+MEX,Mexico,Latin America & Caribbean,Upper middle income,25902.3280,,1.2967,13.9017,4.4300,6.5359,2.2139,4.3220,Not significant,Not significant
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,29682.5826,6.7000,,13.1300,5.1050,,,,Not significant,Not significant
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,72347.4472,7.7000,,11.5583,3.9850,,,,Not significant,Not significant
+MNG,Mongolia,East Asia & Pacific,Upper middle income,20775.3134,,,12.8017,3.6900,8.0412,1.2549,6.7863,Not significant,Not significant
+MOZ,Mozambique,Sub-Saharan Africa,Low income,1703.9095,,,16.5050,4.9850,,,,Not significant,Not significant
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,36238.8657,,1.5983,13.1050,4.7883,,,,Not significant,Not significant
+MYS,Malaysia,East Asia & Pacific,Upper middle income,41528.9023,,1.4200,12.8733,4.2933,5.4374,2.1466,3.2908,Not significant,Not significant
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,9531.6107,,1.3083,14.4083,6.1633,7.0089,3.0216,3.9872,"High, neighbours high",Not significant
+NLD,Netherlands,Europe & Central Asia,High income,86665.2663,7.7000,1.6500,9.1583,3.2217,1.7214,0.5782,1.1433,"Low, neighbours low",Not significant
+NOR,Norway,Europe & Central Asia,High income,104043.6664,8.0000,2.2550,8.2133,2.9517,0.8390,0.4005,0.4385,"Low, neighbours low","Low, neighbours low"
+NPL,Nepal,South Asia,Lower middle income,6175.1590,,1.6067,12.7267,6.1950,5.3137,2.9310,2.3827,Not significant,Not significant
+NZL,New Zealand,East Asia & Pacific,High income,57350.3628,,2.0050,8.0800,2.9400,0.6703,0.6026,0.0677,Not significant,Not significant
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,42248.0954,,2.4567,18.3067,5.7183,12.7784,2.6011,10.1773,Not significant,"High, neighbours high"
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,6577.4279,,1.4267,15.1000,6.5283,7.7882,3.2785,4.5097,Not significant,Not significant
+PAN,Panama,Latin America & Caribbean,High income,43912.8528,,0.7683,13.7767,4.0933,6.4204,1.5541,4.8663,Not significant,Not significant
+PER,Peru,Latin America & Caribbean,Upper middle income,18816.1046,,1.3217,15.6783,3.5617,8.3190,2.0828,6.2363,Not significant,Not significant
+PHL,Philippines,East Asia & Pacific,Upper middle income,12576.9867,,1.6917,10.9400,5.3900,3.5610,2.4963,1.0647,Not significant,Not significant
+POL,Poland,Europe & Central Asia,High income,54591.4477,7.4000,1.4633,10.1517,3.6433,2.7205,1.5732,1.1474,"Low, neighbours low",Not significant
+PRI,Puerto Rico (US),Latin America & Caribbean,High income,52195.5534,,1.3900,10.1983,3.4950,2.8967,0.3739,2.5228,Not significant,Not significant
+PRT,Portugal,Europe & Central Asia,High income,50637.3894,7.3000,1.4750,11.1717,3.7100,3.7822,1.3471,2.4352,Not significant,Not significant
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,20181.4243,,1.4867,16.4583,5.0133,8.6031,3.1005,5.5026,Not significant,Not significant
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,4999.7130,,,18.9900,6.3583,,,,Not significant,Not significant
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,133382.8731,,1.8483,14.2000,4.2700,6.8091,1.7477,5.0614,"High, neighbours high","High, neighbours high"
+ROU,Romania,Europe & Central Asia,High income,51195.1517,7.9000,1.6233,12.0533,3.4200,4.6434,1.3916,3.2517,Not significant,Not significant
+RWA,Rwanda,Sub-Saharan Africa,Low income,4164.4366,,0.9767,15.4783,6.1067,,,,Not significant,Not significant
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,73848.6157,,2.4033,18.7983,5.0150,11.3742,2.6226,8.7516,Not significant,"High, neighbours high"
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,6184.3471,,1.6517,17.4683,5.6867,10.1004,2.7451,7.3553,"High, neighbours high",Not significant
+SGP,Singapore,East Asia & Pacific,High income,163353.9903,,4.5233,9.3417,2.9733,1.9040,0.5411,1.3629,Not significant,Not significant
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,14101.1775,,0.9433,15.1583,5.6700,5.3389,2.6226,2.7164,Not significant,Not significant
+SRB,Serbia,Europe & Central Asia,Upper middle income,34446.5957,6.9000,2.1417,11.6917,4.1983,4.5218,2.1964,2.3254,Not significant,Not significant
+SVK,Slovak Republic,Europe & Central Asia,High income,49303.0950,7.7000,1.7700,10.7750,4.0733,3.4241,1.6102,1.8139,Not significant,Not significant
+SVN,Slovenia,Europe & Central Asia,High income,59764.1397,7.8000,,10.9583,3.5050,3.3157,1.5289,1.7868,Not significant,Not significant
+SWE,Sweden,Europe & Central Asia,High income,73346.5290,7.6000,2.0967,8.8783,3.3917,1.4921,1.1258,0.3663,"Low, neighbours low","Low, neighbours low"
+TGO,Togo,Sub-Saharan Africa,Lower middle income,4079.3638,,,19.9033,6.7833,,,,"High, neighbours high",Not significant
+THA,Thailand,East Asia & Pacific,Upper middle income,26249.7672,,3.2267,13.6033,5.0517,6.2042,2.9649,3.2393,Not significant,Not significant
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,15233.4886,,1.8017,16.1267,5.0400,8.8644,3.8571,5.0073,Not significant,Not significant
+TUR,Turkiye,Europe & Central Asia,Upper middle income,45446.2984,5.9000,2.8783,17.6633,5.6033,10.2838,3.9210,6.3627,Not significant,Not significant
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,4470.9541,,,16.2983,6.8183,6.7631,2.9935,3.7696,Not significant,Not significant
+UGA,Uganda,Sub-Saharan Africa,Low income,3487.6980,,,15.5017,6.2483,7.6234,3.1253,4.4981,Not significant,Not significant
+UKR,Ukraine,Europe & Central Asia,Upper middle income,18904.9805,,1.4583,11.6017,3.3733,4.2154,2.1574,2.0581,Not significant,Not significant
+URY,Uruguay,Latin America & Caribbean,High income,38314.8861,,1.5800,13.3083,4.4267,5.8479,2.2528,3.5950,Not significant,Not significant
+USA,United States,North America,High income,90026.5163,,1.6017,7.3917,2.7467,,,,Not significant,Not significant
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,15609.4403,,2.7683,16.4050,5.6367,9.0451,2.4366,6.6085,Not significant,Not significant
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,18088.4916,,3.1750,14.7000,3.7717,7.3958,2.9161,4.4797,Not significant,Not significant
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,16539.5631,,1.4483,12.4817,4.7300,5.1357,2.0593,3.0764,Not significant,Not significant
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,4447.9966,,1.6583,13.0217,5.2883,,,,Not significant,Not significant
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,6485.3881,,,15.1250,5.0667,3.7639,1.5146,2.2493,Not significant,Not significant
+TWN,,,,,,2.2617,14.8900,4.2250,7.5489,2.0685,5.4804,Not significant,
